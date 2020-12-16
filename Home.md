@@ -1,7 +1,7 @@
-欢迎使用 MeowIOTBot for C# .netcore3.1 (CPv)  
-这里是Wiki的第一页(可不么(✪ω✪))  
-在这里我应该教你怎么配置你的接受端和发送端(～￣▽￣)～,  
-首先你得有个...IOT的服务端,关于这个问题请转移到他们的官方仓库 @ -> [OPQ/IOT 官方仓库WIKI](https://github.com/OPQBOT/OPQ/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)  
+# 欢迎使用 MeowIOTBot for C# .netcore3.1 (CPv)  
+## 这里是Wiki的第一页(可不么(✪ω✪))  
+### 在这里我应该教你怎么配置你的接受端和发送端(～￣▽￣)～,  
+### 首先你得有个...IOT的服务端,关于这个问题请转移到他们的官方仓库 @ -> [OPQ/IOT 服务端配置wiki](https://github.com/OPQBOT/OPQ/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)  
 
 在这个Wiki里面呢,我会教你诸如"MeowIOT"的快速开发特性(借助C#8.0或者7.2(base))  
 怎么几段代码搞定一个复读机机器人等,甚至您可以利用.net平台的优势,进行相关开发.  
