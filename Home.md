@@ -10,7 +10,11 @@
 > ### 在这之前您需要自己创建一个 `.netcore(3.1)的控制台程序`(〃´-ω･)   
 > ### Nuget包以后在主程序内使用引用 `using MeowIOTBot;`ヽ(･ω･´ﾒ)  
 > ### 创建一个主程序死循环,使用 `switch-case` 控制退出程序即可╮(￣▽￣)╭  
-> ### !!!如果作为一个高级开发者您不理解上述语言那请您更换别的框架进行研习(比如 `Native-Lua` / `Python` 等)╰(￣▽￣)╭  
+> ### !!!!!!  
+> ### 作为一个开发者您不理解上述`建议您更换别的框架`进行`研习`  
+> ### 本框架对您来讲难度`可能过高`  
+> ### (比如 `Native-Lua` / `Python` 等)╰(￣▽￣)╭  
+> ### !!!!!!  
 
 1. [基础特性ヾ(ｏ･ω･)ﾉ](https://github.com/DavidSciMeow/MeowIOTBot/wiki/1.%E5%9F%BA%E7%A1%80%E7%89%B9%E6%80%A7%E3%83%BE(%EF%BD%8F%EF%BD%A5%CF%89%EF%BD%A5)%EF%BE%89)
 2. [配置端和部分安全防护建议(｡･ω･｡)](https://github.com/DavidSciMeow/MeowIOTBot/wiki/2.%E9%85%8D%E7%BD%AE%E7%AB%AF%E5%92%8C%E9%83%A8%E5%88%86%E5%AE%89%E5%85%A8%E9%98%B2%E6%8A%A4%E5%BB%BA%E8%AE%AE(%EF%BD%A1%EF%BD%A5%CF%89%EF%BD%A5%EF%BD%A1))
