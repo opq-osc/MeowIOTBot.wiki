@@ -1,16 +1,16 @@
 # 欢迎使用 MeowIOTBot for C# .netcore3.1 (CPv)  
 ## 这里是Wiki的第一页(可不么(✪ω✪))  
 ### 在这里我应该教你怎么配置你的接受端和发送端(～￣▽￣)～,  
+### 本框架的收信端严格采用WebSocket格式,完整报文参考OPQ官方wikiヾ(ｏ･ω･)ﾉ  
 ### 首先你得有个...IOT的服务端,关于这个问题请转移到他们的官方仓库 @ -> [OPQ/IOT 服务端配置wiki](https://github.com/OPQBOT/OPQ/wiki/%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97)  
 ***
 ### 在这个Wiki里面呢,我会教你诸如"MeowIOT"的快速开发特性(借助C#8.0或者7.2(base))  
 ### 怎么几段代码搞定一个复读机机器人等,甚至您可以利用.net平台的优势,进行相关开发.  
 ***
-> 本框架的收信端严格采用WebSocket格式,完整报文参考OPQ官方wikiヾ(ｏ･ω･)ﾉ  
-> 在这之前您需要自己创建一个 `.netcore(3.1)的控制台程序`(〃´-ω･)   
-> Nuget包以后在主程序内使用引用 `using MeowIOTBot;`ヽ(･ω･´ﾒ)  
-> 创建一个主程序死循环,使用 `switch-case` 控制固定输入的时候 `return` 即可╮(￣▽￣)╭  
-> !!!如果作为一个高级开发者您不理解上述语言那请您更换别的框架进行研习(比如 `Native-Lua` / `Python` 等)╰(￣▽￣)╭  
+> ### 在这之前您需要自己创建一个 `.netcore(3.1)的控制台程序`(〃´-ω･)   
+> ### Nuget包以后在主程序内使用引用 `using MeowIOTBot;`ヽ(･ω･´ﾒ)  
+> ### 创建一个主程序死循环,使用 `switch-case` 控制固定输入的时候退出程序 `return` 即可╮(￣▽￣)╭  
+> ### !!!如果作为一个高级开发者您不理解上述语言那请您更换别的框架进行研习(比如 `Native-Lua` / `Python` 等)╰(￣▽￣)╭  
 
 1. [基础特性ヾ(ｏ･ω･)ﾉ](https://github.com/DavidSciMeow/MeowIOTBot/wiki/1.%E5%9F%BA%E7%A1%80%E7%89%B9%E6%80%A7%E3%83%BE(%EF%BD%8F%EF%BD%A5%CF%89%EF%BD%A5)%EF%BE%89)
 2. [配置端和部分安全防护建议(｡･ω･｡)](https://github.com/DavidSciMeow/MeowIOTBot/wiki/2.%E9%85%8D%E7%BD%AE%E7%AB%AF%E5%92%8C%E9%83%A8%E5%88%86%E5%AE%89%E5%85%A8%E9%98%B2%E6%8A%A4%E5%BB%BA%E8%AE%AE(%EF%BD%A1%EF%BD%A5%CF%89%EF%BD%A5%EF%BD%A1))
