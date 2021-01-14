@@ -1,4 +1,4 @@
-# 欢迎使用 MeowIOTBot for C# .netcore3.1 (CPv)  
+# 欢迎使用 MeowIOTBot for C# .netcore3.1/.net5 (CPv)  
 ## 这里是Wiki的第一页(可不么(✪ω✪))  
 ### 在这里我应该教你怎么配置你的接受端和发送端(～￣▽￣)～,  
 ### 本框架的收信端严格采用WebSocket格式,完整报文参考OPQ官方wikiヾ(ｏ･ω･)ﾉ  
