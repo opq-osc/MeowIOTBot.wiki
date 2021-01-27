@@ -15,7 +15,14 @@ r._GroupAtTextMsgRecieve += (s, e) =>
 { 
     if (Array.BinarySearch(e.AtedQQ.ToArray(), s.CurrentQQ) < 0)
     { 
-        /*响应at这个机器人的群聊消息*/ 
+        /*响应at这个机器人的群聊消息(文本类)*/ 
+    }
+};
+r._GroupAtPicMsgRecieve += (s, e) =>
+{
+    if (Array.BinarySearch(e.AtedQQ.ToArray(), s.CurrentQQ) < 0)
+    {
+        /*响应at这个机器人的群聊消息(图片类)*/ 
     }
 };
 ```
