@@ -26,7 +26,7 @@ r._GroupAtTextMsgRecieve += null;
 r._GroupAtTextMsgRecieve += (s,e) => { /*您的处理函数*/ };
 ....
 ```
-### 3.当加好友验证信息为123时通过,其他拒绝
+### 3.当加好友`验证信息`为`123`时通过,`其他拒绝`
 ```
 r.__ON_EVENT_FRIEND_ADD += async (s, e) => {
     _ = e.Content == "123" ? await e.RequestAccept() : await e.RequestDenied();
