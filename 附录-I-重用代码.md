@@ -13,7 +13,7 @@ r._FriendTextMsgRecieve += async (s, e) =>
 ```
 r._GroupAtTextMsgRecieve += (s, e) => 
 { 
-    if (Array.BinarySearch(e.AtedQQ.ToArray(), s.CurrentQQ) < 0)
+    if ((from a in e.AtedQQ where a.QQUid == s.CurrentQQ select a).Any())
     { 
         /*响应at这个机器人的群聊消息(文本类)*/ 
     }
