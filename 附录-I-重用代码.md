@@ -20,7 +20,7 @@ r._GroupAtTextMsgRecieve += (s, e) =>
 };
 r._GroupAtPicMsgRecieve += (s, e) =>
 {
-    if (Array.BinarySearch(e.AtedQQ.ToArray(), s.CurrentQQ) < 0)
+    if ((from a in e.AtedQQ where a.QQUid == s.CurrentQQ select a).Any())
     {
         /*响应at这个机器人的群聊消息(图片类)*/ 
     }
