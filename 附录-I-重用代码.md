@@ -29,7 +29,7 @@ r._GroupAtPicMsgRecieve += (s, e) =>
 ### 2. `取消`服务端本身的订阅转而`自己处理`
 ```
 ....
-r._GroupAtTextMsgRecieve += null;
+r._GroupAtTextMsgRecieve == null;
 r._GroupAtTextMsgRecieve += (s,e) => { /*您的处理函数*/ };
 ....
 ```
